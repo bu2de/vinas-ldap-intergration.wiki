@@ -2534,8 +2534,6 @@ pre code {
 
                 <div dir="auto">
 
-    <h1 class="break-text" v-pre id="bkmrk-page-title">LDAP Authentication</h1>
-
     <div style="clear:left;"></div>
 
             <h5 id="bkmrk-pam-lookup">pam lookup</h5>
