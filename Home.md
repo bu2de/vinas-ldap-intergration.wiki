@@ -12,6 +12,7 @@ Checking following guides to integrate LDAP authentication
 8. [LDAP Authentication NextCloud](https://github.com/fuyuanli/vinas-ldap-intergration/wiki/LDAP-Authentication---NextCloud)
 9. [LDAP-Authentication OMV4](https://github.com/fuyuanli/vinas-ldap-intergration/wiki/LDAP-Authentication---OMV4)
 
-Last two guide will be added (To Do)
+Few guides will be added (To Do)
 * Openfire (xmpp server)
+* Zimbra Mail authenication
 * Integration of OMV4 & Nextcloud on the same physical machine or bind mount the same directory in different LXC
