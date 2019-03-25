@@ -7,9 +7,9 @@ Checking following guides to integrate LDAP authentication
 3. [LDAP Authentication Linux PAM lookup](https://github.com/fuyuanli/vinas-ldap-intergration/wiki/LDAP-Authentication---Linux-PAM-lookup)
 4. [LDAP Authentication pfSense](https://github.com/fuyuanli/vinas-ldap-intergration/wiki/LDAP-Authentication---pfSense)
 5. [LDAP Authentication Redmine](https://github.com/fuyuanli/vinas-ldap-intergration/wiki/LDAP-Authentication---Redmine)
+6. [LDAP Authentication Proxmox VE](https://github.com/fuyuanli/vinas-ldap-intergration/wiki/LDAP-Authentication---Proxmox-VE)
 
 More Guides will be added
-* Proxmox VE
 * Grafana
 * Nextcloud
 * OpenMediaVault 4 (Samba3)
