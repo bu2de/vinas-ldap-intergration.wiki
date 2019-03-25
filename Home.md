@@ -2,11 +2,11 @@ Please Download [OpenLDAP setup Guide](https://raw.githubusercontent.com/fuyuanl
 
 Checking following guides to integrate LDAP authentication
 
-1. LDAP Authentication BookStack
-2. LDAP Authentication GitLab
-3. LDAP Authentication Linux PAM lookup
-4. LDAP Authentication pfSense
-5. LDAP Authentication Redmine
+1. [LDAP Authentication BookStack](https://github.com/fuyuanli/vinas-ldap-intergration/wiki/LDAP-Authentication---BookStack)
+2. [LDAP Authentication GitLab](https://github.com/fuyuanli/vinas-ldap-intergration/wiki/LDAP-Authentication---GitLab)
+3. [LDAP Authentication Linux PAM lookup](https://github.com/fuyuanli/vinas-ldap-intergration/wiki/LDAP-Authentication---Linux-PAM-lookup)
+4. [LDAP Authentication pfSense](https://github.com/fuyuanli/vinas-ldap-intergration/wiki/LDAP-Authentication---pfSense)
+5. [LDAP Authentication Redmine](https://github.com/fuyuanli/vinas-ldap-intergration/wiki/LDAP-Authentication---Redmine)
 
 More Guides will be added
 * Proxmox VE
