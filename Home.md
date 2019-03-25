@@ -10,6 +10,7 @@ Checking following guides to integrate LDAP authentication
 6. [LDAP Authentication Proxmox VE](https://github.com/fuyuanli/vinas-ldap-intergration/wiki/LDAP-Authentication---Proxmox-VE)
 7. [LDAP Authentication Grafana](https://github.com/fuyuanli/vinas-ldap-intergration/wiki/LDAP-Authentication---Grafana)
 8. [LDAP Authentication NextCloud](https://github.com/fuyuanli/vinas-ldap-intergration/wiki/LDAP-Authentication---NextCloud)
+9. [LDAP-Authentication OMV4](https://github.com/fuyuanli/vinas-ldap-intergration/wiki/LDAP-Authentication---OMV4)
 
 More Guides will be added
-* OpenMediaVault 4 (Samba3)
+* Integration of OMV4 & Nextcloud on the same physical machine or bind mount the same directory in different LXC
