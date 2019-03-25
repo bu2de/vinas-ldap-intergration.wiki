@@ -1,0 +1,38 @@
+<p>ssh into grafana instance and edit <strong>/etc/grafana/grafana.ini</strong> , go to <strong>line 295</strong></p>
+<pre><code class="language-">#################################### Auth LDAP ##########################
+[auth.ldap]
+enabled = true
+config_file = /etc/grafana/ldap.toml
+;allow_sign_up = true</code></pre>
+<p>edit <strong>/etc/grafana/ldap.toml</strong></p>
+<pre><code class="language-"># [log]
+# filters = ldap:debug
+# verbose_logging = true
+
+[[servers]]
+# Ldap server host ,specify multiple hosts space separated
+host = "&lt;ldap server ip&gt;"
+port = 389
+use_ssl = false
+start_tls = false
+ssl_skip_verify = true
+bind_dn = "cn=admin,dc=example,dc=com"
+bind_password = "&lt;ldap password&gt;"
+search_filter = "(cn=%s)"
+search_base_dns = ["dc=example,dc=com"]
+group_search_filter = "(&amp;(objectClass=groupOfNames)(!(cn=Domain*))(member=%s))"
+group_search_base_dns = ["ou=Groups,dc=example,dc=com"]
+group_search_filter_user_attribute = "cn"
+
+[servers.attributes]
+name = "givenName"
+surname = "sn"
+username = "cn"
+member_of = "memberOf"
+email =  "mail"
+
+[[servers.group_mappings]]
+group_dn = "sudoers"
+org_role = "Admin"
+grafana_admin = true
+org_id = 1</code></pre>
