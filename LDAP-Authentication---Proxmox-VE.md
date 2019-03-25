@@ -20,4 +20,4 @@ Last Name: &lt;ldap sn&gt;
 Email: &lt;ldap mail&gt;
 Comment: &lt;blank&gt;
 Keys IDs: &lt;blank&gt;</code></pre>
-<p id="bkmrk-please-note-that-pve">Please note that PVE does not automatically populate user/group information like other packages.&nbsp; It uses ldap server primarily only for password authentication only</p>
+<p id="bkmrk-please-note-that-pve">Please note that PVE does not automatically populate user/group information like other packages.&nbsp; It uses ldap server primarily only for password authentication only. Also, LDAP Realm Users cannot access server console via web interface</p>
