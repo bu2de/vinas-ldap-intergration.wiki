@@ -1,4 +1,3 @@
-<h5 id="bkmrk-pfsense">pfSense</h5>
 <p id="bkmrk-system--%3E-user-manag"><strong>System -&gt; User Manager -&gt; Authentication Servers -&gt; Add</strong></p>
 <pre><code class="language-">Descriptive name: &lt;your ldap name&gt;
 Hostname or IP address: &lt;your ldap ip&gt;
@@ -30,4 +29,4 @@ Group membership: Do not change</code></pre>
 <p id="bkmrk-system--%3E-user-manag-1"><strong>System -&gt; User Manager -&gt; Settings</strong></p>
 <p id="bkmrk-change-authenticatio">Change Authentication Server to <strong>&lt;your ldap name&gt;</strong></p>
 <p id="bkmrk-click-saves-%26-test-a">click <strong>Saves &amp; Test </strong>and make sure all with green check passed</p>
-<p id="bkmrk-for-more-trouble-sho">For more trouble shooting can go to <strong>Diagnostics - Authentication&nbsp;<br /></strong></p>**### **
+<p id="bkmrk-for-more-trouble-sho">For more trouble shooting can go to <strong>Diagnostics - Authentication&nbsp;<br /></strong></p>
