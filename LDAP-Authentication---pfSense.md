@@ -30,3 +30,4 @@ Group membership: Do not change</code></pre>
 <p id="bkmrk-change-authenticatio">Change Authentication Server to <strong>&lt;your ldap name&gt;</strong></p>
 <p id="bkmrk-click-saves-%26-test-a">click <strong>Saves &amp; Test </strong>and make sure all with green check passed</p>
 <p id="bkmrk-for-more-trouble-sho">For more trouble shooting can go to <strong>Diagnostics - Authentication&nbsp;<br /></strong></p>
+<p id="bkmrk-vpn%C2%A0--%3E-openvpn%C2%A0--"><strong>VPN&nbsp; -&gt; OpenVPN&nbsp; -&gt; Servers -&gt; Add </strong>and create an openvpn server to your specifics<br />Then edit it and for <strong>Backend for authentication</strong> , select <strong>&lt;your ldap name&gt;</strong><br />It is suggested that create a different group with different privileges for openvpn users, they do not need admin rights.</p>
