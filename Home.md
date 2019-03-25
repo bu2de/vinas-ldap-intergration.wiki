@@ -12,5 +12,4 @@ Checking following guides to integrate LDAP authentication
 8. [LDAP Authentication NextCloud](https://github.com/fuyuanli/vinas-ldap-intergration/wiki/LDAP-Authentication---NextCloud)
 
 More Guides will be added
-* Nextcloud
 * OpenMediaVault 4 (Samba3)
