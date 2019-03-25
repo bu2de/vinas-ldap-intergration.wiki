@@ -1,0 +1,52 @@
+<p id="bkmrk-please-note-that-for">Please note that for nextcloud, it will automatically populates user and groups from ldap. You must test and verify every step.</p>
+<p id="bkmrk-go-to-%2Bapp-enable-ld">go to <strong>+APP</strong> enable <strong>LDAP user and group backend</strong>&nbsp;</p>
+<p id="bkmrk-go-to-settings--%3E-ld">go to <strong>Settings -&gt; LDAP / AD integration</strong></p>
+<p id="bkmrk-server"><strong>Server</strong></p>
+<pre><code class="language-">Host: &lt;ldap server ip&gt;
+Port: 389
+User DN: cn=admin,dc=exmaple,dc=com
+Password: &lt;ldap password&gt;
+One Base DN per line: dc=exmaple,dc=com
+Manually enter LDAP filters: unchecked/No</code></pre>
+<p id="bkmrk-user"><strong>User</strong></p>
+<pre><code class="language-">Edit LDAP Query: (&amp;(objectclass=inetOrgPerson)(cn=*))</code></pre>
+<p id="bkmrk-login-attributes"><strong>Login Attributes</strong></p>
+<pre><code class="language-">LDAP /AD Username: checked/Yes
+LDAP /AD Email Address: unchecked/No
+Other Attributes: select nothing
+Edit LDAP Query -&gt; LDAP Filter: (&amp;(objectClass=inetOrgPerson)(cn=%uid))</code></pre>
+<p id="bkmrk-groups"><strong>Groups</strong></p>
+<pre><code class="language-">Edit LDAP Query -&gt; LDAP Filter: 
+(&amp;(|(objectclass=groupOfNames))(!(cn=Domain Controllers))(!(cn=Domain Computers))(!(cn=Domain Guests))(!(cn=Domain Users)))</code></pre>
+<p id="bkmrk-advance"><strong>Advance</strong></p>
+<pre><code class="language-">#Directory Settings
+User Display Name Field: gecos
+2nd User Display Name Field: cn
+Base User Tree: ou=Users,dc=example,dc=com
+Group Display Name Filed: cn
+Base Group Tree: ou=Groups,dc=example,dc=com
+Group Search Attributes: &lt;blank&gt;
+Group-Member association: member
+Dyanmic Group Member URL: &lt;blank&gt;
+Nested Groups: unchecked/No
+Paging chunksize: 500
+Enable LDAP password changes per user: checked/Yes ***
+Default password policy DN: cn=ppolicy,ou=policies,dc=example,dc=com
+
+#Special Attributes
+Email Field: mail</code></pre>
+<p id="bkmrk-%2A%2A%C2%A0-make-sure-you-h">**&nbsp; Make sure you have enabled Openldap password policy overlay, so that clear text password will automatically hashed with ssha</p>
+<p id="bkmrk-ppolicy_module.ldif"><strong>ppolicy_module.ldif</strong></p>
+<pre><code class="language-">dn: cn=module,cn=config
+objectClass: olcModuleList
+cn: module
+olcModuleLoad: ppolicy.la
+olcModulePath: /usr/lib/ldap</code></pre>
+<p id="bkmrk-ppolicy-overlay.ldif"><strong>ppolicy-overlay.ldif</strong></p>
+<pre><code class="language-">dn: olcOverlay=ppolicy,olcDatabase={1}mdb,cn=config
+objectClass: olcPPolicyConfig
+olcOverlay: ppolicy
+olcPPolicyDefault: cn=ppolicy,ou=policies,dc=example,dc=com
+olcPPolicyUseLockout: FALSE
+olcPPolicyHashCleartext: TRUE</code></pre>
+<p id="bkmrk-ldapadd--y-external-"><code>ldapadd -Y EXTERNAL -H ldapi:/// -f ppolicy_module.ldif</code><br /><code>ldapadd -Y EXTERNAL -H ldapi:/// -f ppolicy-overlay.ldif</code></p>
