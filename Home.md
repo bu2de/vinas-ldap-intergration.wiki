@@ -1,4 +1,4 @@
-Please Download [OpenLDAP setup Guide](https://raw.githubusercontent.com/fuyuanli/vinas-ldap-intergration/master/guides/openldap-guide.html)  (right click and save link as), follow its instructions and create your openldap server and customized LAM Pro 6.6 web configuration interface.
+Please check [OpenLDAP setup Guide](https://github.com/bestlong/vinas-ldap-intergration/blob/openldap-guide-html-to-md/guides/openldap-guide.md)  or [Download it](https://raw.githubusercontent.com/fuyuanli/vinas-ldap-intergration/master/guides/openldap-guide.html)  (right click and save link as), follow its instructions and create your openldap server and customized LAM Pro 6.6 web configuration interface.
 
 Checking following guides to integrate LDAP authentication
 
